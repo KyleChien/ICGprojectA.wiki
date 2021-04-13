@@ -54,3 +54,20 @@ The player can speed up, slow down, reverse, turn left or right by using up, dow
 
 ## Parking Simulation
 
+Two different parking space is provided.
+
+![](https://i.imgur.com/m7nRXAn.png)
+
+When the car is completely parking inside the parking space, it looks great.
+
+![](https://i.imgur.com/zpSFQam.png)
+
+When not, the car turns red to alert the player to park properly.
+
+![](https://i.imgur.com/H464ta7.png)
+
+## Work Division
+
+**簡子堯:** code composition, parking space design
+
+**羅昱恆:** report composition
